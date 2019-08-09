@@ -1,0 +1,1 @@
+https://github.com/zer0Kerbal/ODFCr/wiki#config-file
